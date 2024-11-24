@@ -1,6 +1,13 @@
 Welcome to the CzechFOI-DA wiki!
 
-# How the Data for Analysis Were Prepared
+# How the Data for analysis were prepared
+
+---
+## Summary:
+By following these steps, you'll prepare the data, import it into a database, run SQL 
+queries to create necessary views, export those views to CSV files, and finally run the 
+Python script to perform data analysis. You can customize the script for your own analysis 
+needs as well!
 
 Follow the steps below to prepare the data and run the analysis using Python:
 
