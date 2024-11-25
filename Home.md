@@ -48,6 +48,7 @@ Follow the steps below to prepare the data and run the analysis using Python:
 
 5. **Save the Database:**
    - Go to **File > Write Changes** and ignore any errors.
+   - Close **DB Browser for SQLite**
    - If prompted to save changes to the database file, click **Save**.
 
 ---
